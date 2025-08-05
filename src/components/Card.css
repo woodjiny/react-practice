@@ -1,0 +1,61 @@
+
+:root{
+    --primary-color: #818865;
+    --background-color: #45492D;
+    --burnt-orange: #8B4729;
+	--Gold: #BB8D3F;
+
+}
+
+
+.card:hover {
+  transform: translateY(-20px);
+}
+
+
+.card-section {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+    padding: 20px;
+    background-color:var(--background-color); /* Color de fondo opcional */
+}
+
+.card {
+    width: 250px; /* Ajusta el ancho según tus necesidades */
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    background-color:var(--primary-color);
+    transition: transform 0.3s ease;
+}
+
+.card-image {
+    width: 100%;
+    height: 150px; /* Ajusta la altura según tus necesidades */
+    object-fit: cover;
+}
+
+.card-content {
+    padding: 15px;
+    text-align: center;
+}
+
+.card-content h3 {
+    margin: 0;
+    font-size: 18px;
+}
+
+.card-content p {
+    margin: 10px 0 0;
+    color: #555;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+
+
+
